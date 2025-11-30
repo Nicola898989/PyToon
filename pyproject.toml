@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytoon"
+version = "0.1.0"
+description = "Python encoder/decoder for the TOON (Token-Oriented Object Notation) format."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nicola Santoro", email = "nicola@santoro.ovh" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Nicola898989/PyToon"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.4.0"]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
