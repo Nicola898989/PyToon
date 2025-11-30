@@ -1,4 +1,4 @@
-"""Configuration objects and enums for PyToon."""
+"""Configuration objects and enums for Toon for Phyton."""
 
 from __future__ import annotations
 

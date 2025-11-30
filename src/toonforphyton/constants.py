@@ -1,4 +1,4 @@
-"""Shared constants for the PyToon encoder and decoder."""
+"""Shared constants for the Toon for Phyton encoder and decoder."""
 
 DEFAULT_DELIMITER = ","
 COLON = ":"

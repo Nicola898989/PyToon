@@ -1,4 +1,4 @@
-"""Public API for the PyToon library."""
+"""Public API for the Toon for Phyton library."""
 
 from __future__ import annotations
 
@@ -27,6 +27,8 @@ __all__ = [
     "LengthMismatchBehavior",
     "ToonDecodeWarning",
 ]
+
+__version__ = "0.1.0"
 
 
 def encode(value: Any, options: Optional[ToonOptions] = None) -> str:

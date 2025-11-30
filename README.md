@@ -1,4 +1,6 @@
-# PyToon
+# Toon for Phyton
+
+PyPI: https://pypi.org/project/toon-for-phyton/
 
 Python port of [ToonNet](https://github.com/Nicola898989/ToonNet): a dependency-free encoder/decoder for **TOON (Token-Oriented Object Notation)**, aimed at reducing JSON verbosity while keeping deterministic structure for logs and LLM prompts.
 
@@ -11,9 +13,11 @@ Python port of [ToonNet](https://github.com/Nicola898989/ToonNet): a dependency-
 
 ## Installation
 
-Self contained; add to your `PYTHONPATH` or install editable:
+Install from PyPI (recommended) or work editable:
 
 ```bash
+pip install toon-for-phyton
+# or for local dev
 pip install -e .
 ```
 
@@ -22,7 +26,7 @@ No external dependencies.
 ## Quick start
 
 ```python
-from pytoon import (
+from toonforphyton import (
     encode,
     decode,
     ToonOptions,
@@ -99,10 +103,10 @@ expanded = decode(folded, ToonDecodeOptions(expand_paths=PathExpansionMode.SAFE)
 ## Project layout
 
 ```
-PyToon/
+Toon for Phyton/
 ├── README.md
 ├── src/
-│   └── pytoon/
+│   └── toonforphyton/
 │       ├── __init__.py
 │       ├── constants.py
 │       ├── decoder.py

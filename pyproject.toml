@@ -3,17 +3,33 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pytoon"
+name = "toon-for-phyton"
 version = "0.1.0"
-description = "Python encoder/decoder for the TOON (Token-Oriented Object Notation) format."
+description = "Toon for Phyton: Python encoder/decoder for the TOON (Token-Oriented Object Notation) format."
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Nicola Santoro", email = "nicola@santoro.ovh" }]
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["serialization", "toon", "json", "llm", "logging", "telemetry"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Text Processing :: Markup",
+]
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/Nicola898989/PyToon"
+Homepage = "https://github.com/Nicola898989/ToonPy"
+Repository = "https://github.com/Nicola898989/ToonPy"
+Issues = "https://github.com/Nicola898989/ToonPy/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8.4.0"]

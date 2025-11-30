@@ -1,6 +1,6 @@
 import pytest
 
-from pytoon import (
+from toonforphyton import (
     KeyFoldingMode,
     LengthMismatchBehavior,
     PathExpansionMode,
